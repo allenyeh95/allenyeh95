@@ -1,6 +1,7 @@
 ## Hi there 
 
-
+I am artist2020 ,a available person ,focusing on dynamic grid trade system .
+All my code comes straight from AI — because logic is king!
 <!--
 **allenyeh95/allenyeh95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
