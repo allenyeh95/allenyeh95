@@ -2,3 +2,5 @@
 
 I am ck7700, a available person, focusing on dynamic grid trade system.
 All my code comes straight from AI — cuz logic is king!
+
+Кто не идёт вперёд, тот идёт назад.
